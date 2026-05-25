@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giacomo Napoli — Studente di Informatica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">GN<span class="dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="materie.html">Materie</a></li>
+      <li><a href="edcivica.html">Ed. Civica</a></li>
+      <li><a href="pcto.html">PCTO</a></li>
+      <li><a href="contatti.html">Contatti</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Menu">&#9776;</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-text">INFORMATICA</div>
+    <div class="hero-content">
+      <p class="hero-tag">Classe 5ª CM · A.S. 2025/2026</p>
+      <h1 class="hero-name">Giacomo<br /><em>Napoli</em></h1>
+      <p class="hero-sub">Studente di Informatica — IIS "Marconi Pieralisi", Jesi</p>
+      <p class="hero-desc">Cinque anni di scuola, le cose che mi appassionano, qualche progetto: ecco quello che ho da raccontare.</p>
+      <div class="hero-cta">
+        <a href="#chi-sono" class="btn btn-primary">Scopri di più</a>
+        <a href="materie.html" class="btn btn-outline">Le mie materie</a>
+      </div>
+    </div>
+    <div class="hero-deco">
+      <div class="deco-circle"></div>
+      <div class="deco-line"></div>
+    </div>
+    <div class="scroll-hint">↓ scroll</div>
+  </section>
+
+  <!-- CHI SONO -->
+  <section id="chi-sono" class="section chi-sono">
+    <div class="container">
+      <div class="section-label">01 — Chi sono</div>
+      <div class="chi-grid">
+        <div class="chi-text">
+          <h2>Una persona curiosa<br /><em>e metodica.</em></h2>
+          <p>Ho 18 anni e vivo a Ostra, un piccolo comune della provincia di Ancona. Sono una persona curiosa e metodica: amo capire come funzionano le cose, smontarle (a volte letteralmente) e rimontarle migliorandole. È questa curiosità che, dalle scuole medie in poi, mi ha portato verso l'informatica e che oggi mi fa immaginare un futuro nel quale costruire tecnologie utili alle persone. Famiglia, amici di sempre e i compagni di classe che ho conosciuto in questi cinque anni sono la parte che, di tutto, conta di più.</p>
+        </div>
+        <div class="chi-img">
+          <div class="img-frame">
+            <img src="immagini/profilo.jpg" alt="Giacomo Napoli" onerror="this.style.display='none';this.parentElement.classList.add('img-placeholder')" />
+            <div class="img-fallback">GN</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Percorso di studi -->
+      <div class="percorso">
+        <div class="percorso-icon">🎓</div>
+        <div>
+          <h3>Il mio percorso di studi</h3>
+          <p>Ho frequentato la scuola primaria e media nel mio paese, poi ho scelto l'IIS "Marconi Pieralisi" di Jesi perché sentivo già da tempo l'interesse per il mondo digitale e volevo una scuola che mi desse competenze pratiche oltre alla preparazione teorica. Nel triennio ho approfondito programmazione, basi di dati, reti e progettazione software, scoprendo aree che mi affascinano in modo particolare come l'intelligenza artificiale e la cybersecurity. Dopo il diploma, vorrei iscrivermi al corso di laurea in Ingegneria Informatica all'Università Politecnica delle Marche.</p>
+        </div>
+      </div>
+
+      <!-- Futuro -->
+      <div class="futuro-card">
+        <h3>Uno sguardo al futuro</h3>
+        <p>Guardando avanti so che ci sono ancora tante cose da imparare. Sono motivato ad affrontare le sfide universitarie e professionali che verranno e mi piacerebbe lavorare, un giorno, in un'impresa che faccia ricerca e sviluppo nel campo dell'intelligenza artificiale applicata, possibilmente nel mio territorio. Penso che le Marche, e in particolare la zona di Jesi, offrano oggi realtà industriali molto stimolanti per chi vuole unire tecnologia e innovazione.</p>
+        <div class="futuro-tags">
+          <span>Ingegneria Informatica</span>
+          <span>Intelligenza Artificiale</span>
+          <span>Università Politecnica Marche</span>
+          <span>R&D</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PASSIONI -->
+  <section id="passioni" class="section passioni">
+    <div class="container">
+      <div class="section-label">02 — Passioni</div>
+      <h2>La scuola occupa una parte importante delle mie giornate, ma non è tutto.</h2>
+      <p class="passioni-intro">Ci sono alcune passioni che, fuori dall'aula, raccontano meglio chi sono: la musica, la palestra, la tecnologia e i viaggi.</p>
+
+      <div class="passioni-grid">
+        <div class="passione-card" style="--c: #1a1a2e">
+          <div class="passione-icon">🎵</div>
+          <h3>Musica</h3>
+          <p>Ascolto musica praticamente ogni giorno, soprattutto trap e rap italiano e internazionale. Mi piace perché riesce sia a caricarmi sia ad aiutarmi a staccare dopo una giornata pesante. Quando studio o programmo tengo quasi sempre le cuffie nelle orecchie.</p>
+        </div>
+        <div class="passione-card" style="--c: #1a2e1a">
+          <div class="passione-icon">🏋️</div>
+          <h3>Palestra</h3>
+          <p>Da qualche tempo frequento la palestra con costanza. Allenarmi è diventato un modo per scaricare lo stress, migliorarmi e mantenere disciplina anche fuori dalla scuola. La palestra mi ha insegnato che i risultati arrivano soprattutto con continuità e impegno.</p>
+        </div>
+        <div class="passione-card" style="--c: #2e1a1a">
+          <div class="passione-icon">💻</div>
+          <h3>Tecnologia</h3>
+          <p>È la passione che ha guidato la mia scelta della scuola. Mi piace assemblare PC, smanettare con Arduino e Raspberry Pi. Da qualche mese ho un piccolo server casalingo con cloud personale, ad-blocker di rete e automazioni domotiche.</p>
+        </div>
+        <div class="passione-card" style="--c: #1a2a2e">
+          <div class="passione-icon">✈️</div>
+          <h3>Viaggi</h3>
+          <p>Mi piace viaggiare ogni volta che ne ho l'occasione, anche solo per pochi giorni. Ogni esperienza lascia sempre qualcosa. Tra i viaggi che ricordo con più piacere c'è stata la gita in Grecia, bellissima sia per i luoghi sia per il tempo con i compagni.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LINK RAPIDI -->
+  <section class="quick-links">
+    <div class="container">
+      <div class="ql-grid">
+        <a href="materie.html" class="ql-card">
+          <span class="ql-num">10</span>
+          <span class="ql-label">Materie<br />scolastiche</span>
+          <span class="ql-arrow">→</span>
+        </a>
+        <a href="edcivica.html" class="ql-card">
+          <span class="ql-num">6</span>
+          <span class="ql-label">Sezioni Ed.<br />Civica</span>
+          <span class="ql-arrow">→</span>
+        </a>
+        <a href="pcto.html" class="ql-card">
+          <span class="ql-num">JAM</span>
+          <span class="ql-label">PCTO<br />Internazional</span>
+          <span class="ql-arrow">→</span>
+        </a>
+        <a href="contatti.html" class="ql-card">
+          <span class="ql-num">@</span>
+          <span class="ql-label">Contatti<br />& Social</span>
+          <span class="ql-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Giacomo Napoli · IIS "Marconi Pieralisi" Jesi · Classe 5ª CM</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
